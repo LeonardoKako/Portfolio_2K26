@@ -36,13 +36,13 @@ const Projects: React.FC = () => {
 
       {/* CTA Section (Propaganda) */}
       <section className='mt-xl animate-fade-up'>
-        <div className='relative bg-surface-container-highest border border-outline/20 rounded overflow-hidden group'>
+        <div className='relative bg-surface-container-high border border-outline/25 rounded-xl overflow-hidden group'>
           {/* Decorative Grid Background */}
           <div
             className='absolute inset-0 opacity-10 pointer-events-none'
             style={{
               backgroundImage:
-                "linear-gradient(to right, #81d8ac 1px, transparent 1px), linear-gradient(to bottom, #81d8ac 1px, transparent 1px)",
+                "linear-gradient(to right, #38bdf8 1px, transparent 1px), linear-gradient(to bottom, #38bdf8 1px, transparent 1px)",
               backgroundSize: "40px 40px",
             }}
           ></div>
@@ -59,7 +59,7 @@ const Projects: React.FC = () => {
 
             <Link
               to='/contact'
-              className='bg-primary text-background font-headline-md text-[18px] text-headline-md px-lg py-md rounded hover:drop-shadow-[0_0_25px_rgba(129,216,172,0.5)] hover:scale-105 transition-all flex items-center gap-md group/btn'
+              className='bg-primary text-on-primary font-headline-md font-bold text-[16px] px-lg py-md rounded-lg hover:shadow-[0_0_25px_rgba(56,189,248,0.45)] hover:scale-105 transition-all flex items-center gap-md group/btn shrink-0'
             >
               {t.projects.cta.button}
               <ArrowRight className='w-6 h-6 group-hover/btn:translate-x-2 transition-transform' />

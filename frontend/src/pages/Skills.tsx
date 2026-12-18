@@ -4,7 +4,7 @@ import { useSeo } from "../hooks/useSeo";
 import { mainSkills, anotherSkills } from "../translations/skills";
 import StackCard from "../components/StackCard";
 import SkillCard from "../components/SkillCard";
-import { Layout, Server, Cpu, Layers } from "lucide-react";
+import { Layout, Server, Database, Cloud, Layers } from "lucide-react";
 import PageTitle from "../components/PageTitle";
 
 const Skills: React.FC = () => {
@@ -15,10 +15,10 @@ const Skills: React.FC = () => {
   const otherSkills = anotherSkills;
 
   const stackCategories = [
-    { id: "Frontend", icon: Layout },
     { id: "Backend", icon: Server },
-    { id: "Database", icon: Server },
-    { id: "Infra", icon: Cpu },
+    { id: "Database", icon: Database },
+    { id: "Infra", icon: Cloud },
+    { id: "Frontend", icon: Layout },
   ] as const;
 
   return (

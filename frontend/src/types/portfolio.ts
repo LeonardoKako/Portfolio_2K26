@@ -8,7 +8,8 @@ export interface Project {
   description: Record<Language, string>;
   shortDescription: Record<Language, string>;
   stack: string[];
-  image: string;
+  image?: string;
+  badge?: Record<Language, string>;
   githubUrl?: string;
   deployUrl?: string;
   videoUrl?: string;

@@ -28,10 +28,10 @@ const Home: React.FC = () => {
             <span className='font-label-sm text-label-sm text-primary uppercase tracking-[0.4em] mb-sm block opacity-80'>
               {t.hero.est}
             </span>
-            <h1 className='font-display-lg text-[4.5rem] md:text-[6.5rem] lg:text-[8.5rem] uppercase leading-[0.8] tracking-tighter animate-fade-up'>
+            <h1 className='font-display-lg font-bold text-[3.5rem] md:text-[5rem] lg:text-[6.2rem] uppercase leading-[0.9] tracking-tight animate-fade-up'>
               {t.hero.title.split(" // ")[0]}
               <br />
-              <span className='text-outline-variant text-[3.5rem] md:text-[5rem] lg:text-[7rem] opacity-50'>
+              <span className='text-outline-variant text-[2.4rem] md:text-[3.5rem] lg:text-[4.4rem]'>
                 {t.hero.title.split(" // ")[1]}
               </span>
             </h1>
@@ -47,7 +47,7 @@ const Home: React.FC = () => {
                 {t.hero.availability}
               </span>
               <div className='flex items-center gap-2'>
-                <span className='w-2 h-2 rounded-full bg-primary animate-pulse'></span>
+                <span className='w-2 h-2 rounded-full bg-secondary animate-pulse'></span>
                 <span className='font-headline-sm text-headline-sm text-on-surface'>
                   {t.hero.openToWork}
                 </span>
@@ -65,25 +65,25 @@ const Home: React.FC = () => {
           </div>
         </div>
 
-        <div className='flex-1 relative w-full aspect-[4/5] lg:aspect-auto lg:h-[700px] border border-outline/20 rounded overflow-hidden group animate-fade-up delay-300'>
+        <div className='flex-1 relative w-full aspect-[4/5] lg:aspect-auto lg:h-[640px] border border-outline/25 rounded-xl overflow-hidden group animate-fade-up delay-300 shadow-[0_20px_60px_rgba(0,0,0,0.45)]'>
           {/* Overlay Details */}
           <div className='absolute top-4 left-4 z-20 flex flex-col gap-2'>
-            <div className='bg-surface/80 backdrop-blur-md border border-outline/20 p-2 font-mono text-[10px] text-primary flex items-center gap-2'>
+            <div className='bg-surface/85 backdrop-blur-md border border-outline/25 rounded-lg px-3 py-1.5 font-mono text-[10px] text-primary flex items-center gap-2'>
               <Terminal className='w-3 h-3' />
-              USER_ID: lEO_FLEITH
+              USER_ID: LEO_FLEITH
             </div>
           </div>
 
-          <div className='absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10 opacity-60'></div>
+          <div className='absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10 opacity-70'></div>
 
           <img
             src={leoFoto}
-            alt='K. Fleith'
-            className='w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 scale-105 group-hover:scale-100'
+            alt='Leonardo Fleith'
+            className='w-full h-full object-cover grayscale-[35%] group-hover:grayscale-0 transition-all duration-700 scale-[1.03] group-hover:scale-100'
           />
 
           <div className='absolute bottom-6 right-6 z-20'>
-            <div className='bg-primary text-background px-4 py-2 font-display-sm text-[14px] uppercase tracking-widest skew-x-[-12deg]'>
+            <div className='bg-primary text-on-primary px-4 py-2 rounded-lg font-display-sm font-bold text-[12px] uppercase tracking-widest shadow-[0_0_24px_rgba(56,189,248,0.35)]'>
               {t.hero.buildVersion}
             </div>
           </div>
@@ -91,34 +91,18 @@ const Home: React.FC = () => {
       </section>
 
       {/* Expertise Marquee */}
-      <section className='py-xl overflow-hidden border-y border-outline/10 bg-surface-container-low/30 -mx-gutter px-gutter'>
+      <section className='py-lg overflow-hidden border-y border-outline/15 bg-surface-container-low/50 -mx-gutter px-gutter'>
         <div className='flex whitespace-nowrap animate-marquee'>
           {[1, 2, 3, 4].map((i) => (
             <div key={i} className='flex items-center gap-xl mx-xl'>
-              <span className='font-display-lg text-[2rem] text-outline-variant uppercase'>
-                React.js
-              </span>
-              <span className='w-2 h-2 rounded-full bg-primary/40'></span>
-              <span className='font-display-lg text-[2rem] text-outline-variant uppercase'>
-                TypeScript
-              </span>
-              <span className='w-2 h-2 rounded-full bg-primary/40'></span>
-              <span className='font-display-lg text-[2rem] text-outline-variant uppercase'>
-                Node.js
-              </span>
-              <span className='w-2 h-2 rounded-full bg-primary/40'></span>
-              <span className='font-display-lg text-[2rem] text-outline-variant uppercase'>
-                Next.js
-              </span>
-              <span className='w-2 h-2 rounded-full bg-primary/40'></span>
-              <span className='font-display-lg text-[2rem] text-outline-variant uppercase'>
-                PostgreSQL
-              </span>
-              <span className='w-2 h-2 rounded-full bg-primary/40'></span>
-              <span className='font-display-lg text-[2rem] text-outline-variant uppercase'>
-                Docker
-              </span>
-              <span className='w-2 h-2 rounded-full bg-primary/40'></span>
+              {["Go (Golang)", "TypeScript", "NestJS", "Node.js", "PostgreSQL", "Docker", "AWS", "React"].map((item) => (
+                <React.Fragment key={item}>
+                  <span className='font-display-lg font-bold text-[1.75rem] text-outline-variant uppercase tracking-tight'>
+                    {item}
+                  </span>
+                  <span className='w-1.5 h-1.5 rounded-full bg-primary/50'></span>
+                </React.Fragment>
+              ))}
             </div>
           ))}
         </div>
@@ -163,21 +147,21 @@ const Home: React.FC = () => {
       </section>
 
       {/* Expertise Stats */}
-      <section className='py-xl grid grid-cols-1 md:grid-cols-3 gap-px bg-outline/10 border border-outline/10 rounded overflow-hidden'>
+      <section className='py-xl grid grid-cols-1 md:grid-cols-3 gap-px bg-outline/15 border border-outline/15 rounded-xl overflow-hidden'>
         {[
-          { label: t.hero.stats.projects, value: "12+", icon: Globe },
-          { label: t.hero.stats.experience, value: "01+", icon: Cpu },
-          { label: t.hero.stats.codeLines, value: "450K+", icon: Code2 },
+          { label: t.hero.stats.projects, value: "03+", icon: Globe },
+          { label: t.hero.stats.experience, value: "1.5+", icon: Cpu },
+          { label: t.hero.stats.codeLines, value: "GO + AWS", icon: Code2 },
         ].map((stat, i) => (
           <div
             key={i}
-            className='bg-background p-lg flex flex-col items-center text-center group hover:bg-surface-container-low transition-colors'
+            className='bg-surface-container-low p-lg flex flex-col items-center text-center group hover:bg-surface-container transition-colors'
           >
-            <stat.icon className='w-8 h-8 text-primary mb-md opacity-40 group-hover:opacity-100 transition-opacity' />
-            <span className='font-display-lg text-[3rem] text-on-surface leading-none mb-2'>
+            <stat.icon className='w-7 h-7 text-primary mb-md opacity-60 group-hover:opacity-100 transition-opacity' />
+            <span className='font-display-lg font-bold text-[2.6rem] text-on-surface leading-none mb-2 tracking-tight'>
               {stat.value}
             </span>
-            <span className='font-label-sm text-label-sm text-outline uppercase tracking-widest'>
+            <span className='font-label-sm text-[11px] text-outline uppercase tracking-widest'>
               {stat.label}
             </span>
           </div>

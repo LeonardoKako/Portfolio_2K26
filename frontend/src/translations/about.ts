@@ -1,154 +1,142 @@
 export const about = {
   "pt-BR": {
-    title1: "BIOGRAFIA",
-    title2: "PESSOAL",
-    description: "Atuo na intersecção entre precisão estética e estabilidade técnica. Minha jornada começou nas artes visuais, onde aprendi que a estrutura é a base do significado. Hoje, aplico esses mesmos princípios ao desenvolvimento fullstack.",
+    title1: "PERFIL DE",
+    title2: "ENGENHARIA",
+    description: "Engenheiro de Software graduado em Análise e Desenvolvimento de Sistemas, focado em projetar e construir sistemas web em produção, APIs resilientes e soluções de back-end com base sólida em infraestrutura de TI.",
     identification: {
       title: "IDENTIFICAÇÃO",
       name: "Leonardo Fleith",
-      role: "Desenvolvedor Fullstack",
-      age: "20 Anos",
+      role: "Engenheiro de Software",
+      age: "21 Anos",
       location: "Florianópolis, SC",
       country: "Brasil",
-      status: "Trabalhando",
-      experience: "1 Anos de Exp.",
+      status: "Atuando na Unicesusc",
+      experience: "1.5+ Anos de Exp.",
     },
     narrative: {
-      title: "NARRATIVA OPERACIONAL",
-      text: "Não apenas escrevo código; projeto sistemas que minimizam falhas e maximizam a eficiência operacional. Minha experiência em Design Gráfico é fundamental no meu trabalho como desenvolvedor Front-End, permitindo aplicar conceitos de hierarquia visual e tipografia para construir interfaces atraentes e coerentes.",
-      tags: ["SISTEMAS", "DESIGN", "ESTABILIDADE", "RIGOR"]
+      title: "NARRATIVA TÉCNICA",
+      text: "Atuo no desenvolvimento ponta a ponta de sistemas internos críticos na Unicesusc — incluindo intranet corporativa com chat, chamados e eventos, autenticação centralizada e o sistema Pró-Comunidade — utilizando NestJS, Node.js, TypeScript, PostgreSQL, Prisma, Docker e React. Paralelamente, venho aprofundando minha especialização em Go (Golang) como stack principal de back-end e me preparando para certificações AWS.",
+      tags: ["BACK-END", "GOLANG", "CLOUD / AWS", "SISTEMAS"]
     },
     professional_log: {
       title: "LOG PROFISSIONAL",
-      title1: "LOG",
+      title1: "EXPERIÊNCIA",
       title2: "PROFISSIONAL",
-      version: "VER: 2026.02 // TRACKER",
+      version: "VER: 2027.01 // TRACKER",
       experiences: [
         {
           date: "07/2025 — PRESENTE",
-          role: "Desenvolvedor Fullstack",
-          company: "UNICESUSC",
-          description: "Atuação na equipe de tecnologia da informação, auxiliando na manutenção de sistemas e infraestrutura, suporte aos usuários e participação em melhorias e projetos internos que contribuem para a inovação da instituição.",
-        },
-        {
-          date: "06/2024 — 09/2024",
-          role: "Designer Gráfico",
-          company: "MEGA ELÉTRON",
-          description: "Criação de identidades visuais e materiais gráficos. Essa experiência foi fundamental para aplicar conceitos de hierarquia visual, tipografia e paleta de cores no desenvolvimento de interfaces.",
+          role: "Engenheiro de Software",
+          company: "CENTRO UNIVERSITÁRIO CESUSC (UNICESUSC)",
+          description: "Projeto, desenvolvimento e manutenção de sistemas web internos críticos utilizados por setores acadêmicos e administrativos (Intranet com chat, chamados e solicitação de eventos, Auth centralizado e Pró-Comunidade). Atuação em APIs REST com NestJS/Node.js, TypeScript, Prisma, PostgreSQL, Docker e React, aliada à operação de infraestrutura corporativa (servidores, redes e ambientes).",
         },
       ],
     },
     academic_log: {
       title: "LOG ACADÊMICO",
-      title1: "LOG",
-      title2: "ACADÊMICO",
-      version: "VER: 2026.02 // EDUCATION",
+      title1: "FORMAÇÃO",
+      title2: "ACADÊMICA",
+      version: "VER: 2027.01 // EDUCATION",
       entries: [
         {
-          date: "08/2024 — PRESENTE",
-          role: "Análise e Des. de Sistemas",
-          company: "CESUSC",
-          description: "Graduação focada em fundamentos de computação, arquitetura de sistemas e desenvolvimento de software. Base sólida para construção de soluções tecnológicas robustas.",
-        },
-        {
-          date: "10/2025 — 05/2026",
-          role: "Inglês para Desenvolvedores",
-          company: "DevSpeak Academy",
-          description: "Formação em inglês com foco intensivo em conversação, dinâmicas práticas e vocabulário técnico para o mercado global de tecnologia.",
+          date: "08/2024 — 08/2026 (CONCLUÍDO)",
+          role: "Tecnólogo em Análise e Des. de Sistemas",
+          company: "CENTRO UNIVERSITÁRIO CESUSC",
+          description: "Graduação concluída com foco em engenharia de software, arquitetura de sistemas, bancos de dados e desenvolvimento de aplicações corporativas.",
         },
         {
           date: "08/2024 — 02/2025",
-          role: "Desenvolvedor Front-end",
+          role: "Engenheiro Front-End",
           company: "EBAC",
-          description: "Curso profissionalizante focado em tecnologias modernas de interface, garantindo maestria em layouts responsivos e experiência do usuário.",
+          description: "Formação profissionalizante focada em engenharia de interfaces modernas com React, TypeScript, testes automatizados e arquitetura front-end.",
         },
         {
           date: "01/2021 — 01/2024",
-          role: "Curso Técnico",
+          role: "Ensino Médio Integrado — Des. de Sistemas",
           company: "SESI SENAI",
-          description: "Formação técnica de base, estabelecendo os primeiros contatos com lógica de programação e fundamentos de tecnologia.",
+          description: "Formação técnica integrada em Desenvolvimento de Sistemas, consolidando lógica de programação, bancos de dados e fundamentos de engenharia de software.",
+        },
+        {
+          date: "07/2025 — 05/2026",
+          role: "Inglês para Desenvolvedores",
+          company: "DEVSPEAK ACADEMY",
+          description: "Treinamento intensivo de inglês técnico e profissional voltado para comunicação global, leitura de documentação e entrevistas internacionais.",
         },
       ],
     },
     footer: {
-      sync: "Bio_Update // Sync_Complete",
-      encrypted: "Hardware_Encrypted"
+      sync: "Bio_Update // 2027_Sync_Complete",
+      encrypted: "Systems_Engineering_Profile"
     }
   },
   "en-US": {
-    title1: "PERSONAL",
-    title2: "SYNOPSIS BIO",
-    description: "I operate at the intersection of aesthetic precision and technical stability. My journey began in the visual arts, where I learned that structure is the foundation of meaning. Today, I apply those same principles to fullstack development.",
+    title1: "ENGINEERING",
+    title2: "PROFILE",
+    description: "Software Engineer holding a degree in Systems Analysis and Development, focused on designing and shipping production web systems, resilient APIs, and back-end services backed by hands-on corporate IT infrastructure experience.",
     identification: {
       title: "IDENTIFICATION",
       name: "Leonardo Fleith",
-      role: "Fullstack Developer",
-      age: "20 Years Old",
+      role: "Software Engineer",
+      age: "21 Years Old",
       location: "Florianópolis, SC",
       country: "Brazil",
-      status: "Working",
-      experience: "1 Years Exp.",
+      status: "Working at Unicesusc",
+      experience: "1.5+ Years Exp.",
     },
     narrative: {
-      title: "OPERATIONAL NARRATIVE",
-      text: "I don't just write code; I architect systems that minimize failures and maximize operational efficiency. My background in Graphic Design is fundamental to my work as a Front-End developer, allowing me to apply visual hierarchy and typography concepts to build attractive and coherent interfaces.",
-      tags: ["SYSTEMS", "DESIGN", "STABILITY", "RIGOR"]
+      title: "TECHNICAL NARRATIVE",
+      text: "I build and maintain mission-critical internal systems at Unicesusc — including a unified corporate intranet with chat, ticketing, and event workflows, a centralized authentication service, and the Pró-Comunidade platform — using NestJS, Node.js, TypeScript, PostgreSQL, Prisma, Docker, and React. I am currently deepening my specialization in Go (Golang) as my primary back-end stack and preparing for AWS certifications.",
+      tags: ["BACK-END", "GOLANG", "CLOUD / AWS", "SYSTEMS"]
     },
     professional_log: {
       title: "PROFESSIONAL LOG",
       title1: "PROFESSIONAL",
-      title2: "LOG",
-      version: "VER: 2026.02 // TRACKER",
+      title2: "EXPERIENCE",
+      version: "VER: 2027.01 // TRACKER",
       experiences: [
         {
           date: "07/2025 — PRESENT",
-          role: "Fullstack Developer",
-          company: "UNICESUSC",
-          description: "Working in the IT team, assisting in systems and infrastructure maintenance, user support, and participation in improvements and internal projects that contribute to the institution's innovation.",
-        },
-        {
-          date: "06/2024 — 09/2024",
-          role: "Graphic Designer",
-          company: "MEGA ELÉTRON",
-          description: "Creation of visual identities and graphic materials. This experience was fundamental to applying visual hierarchy, typography, and color palette concepts in interface development.",
+          role: "Software Engineer",
+          company: "CENTRO UNIVERSITÁRIO CESUSC (UNICESUSC)",
+          description: "Architect, develop, and maintain mission-critical internal web applications across academic and administrative departments (Corporate Intranet with chat, ticketing & event requests, Centralized Auth Service, and Pró-Comunidade). Focused on REST APIs with NestJS/Node.js, TypeScript, Prisma, PostgreSQL, Docker, and React, alongside corporate IT infrastructure (servers, networking, and environments).",
         },
       ],
     },
     academic_log: {
       title: "ACADEMIC LOG",
       title1: "ACADEMIC",
-      title2: "LOG",
-      version: "VER: 2026.02 // EDUCATION",
+      title2: "BACKGROUND",
+      version: "VER: 2027.01 // EDUCATION",
       entries: [
         {
-          date: "08/2024 — PRESENT",
-          role: "Systems Analysis and Dev.",
-          company: "CESUSC",
-          description: "Bachelor's degree focused on computing fundamentals, system architecture, and software development. Solid foundation for building robust technological solutions.",
-        },
-        {
-          date: "10/2025 — 05/2026",
-          role: "English for Developers",
-          company: "DevSpeak Academy",
-          description: "English training with an intensive focus on speaking, practical conversation dynamics, and technical vocabulary for the global tech market.",
+          date: "08/2024 — 08/2026 (COMPLETED)",
+          role: "A.S. in Systems Analysis and Development",
+          company: "CENTRO UNIVERSITÁRIO CESUSC",
+          description: "Completed degree focused on software engineering, systems architecture, relational databases, and enterprise application development.",
         },
         {
           date: "08/2024 — 02/2025",
-          role: "Front-end Developer",
+          role: "Front-End Engineer",
           company: "EBAC",
-          description: "Professional course focused on modern interface technologies, ensuring mastery of responsive layouts and user experience.",
+          description: "Professional program covering modern front-end engineering with React, TypeScript, automated testing, and scalable UI architecture.",
         },
         {
           date: "01/2021 — 01/2024",
-          role: "Technical Course",
+          role: "Technical High School — Systems Development",
           company: "SESI SENAI",
-          description: "Foundational technical training, establishing the first contacts with programming logic and technology fundamentals.",
+          description: "Integrated technical high school in Systems Development, building a strong foundation in programming logic, databases, and software fundamentals.",
+        },
+        {
+          date: "07/2025 — 05/2026",
+          role: "English for Developers",
+          company: "DEVSPEAK ACADEMY",
+          description: "Intensive English training focused on technical vocabulary, global team communication, and international engineering workflows.",
         },
       ],
     },
     footer: {
-      sync: "Bio_Update // Sync_Complete",
-      encrypted: "Hardware_Encrypted"
+      sync: "Bio_Update // 2027_Sync_Complete",
+      encrypted: "Systems_Engineering_Profile"
     }
   }
 };

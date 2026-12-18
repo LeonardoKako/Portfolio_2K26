@@ -1,40 +1,40 @@
 export const home = {
   "pt-BR": {
-    title: "LEO FLEITH // FULLSTACK",
-    subtitle: "Desenvolvedor focado em criar sistemas de alta performance e interfaces industriais. Transformando conceitos complexos em infraestruturas digitais sólidas e escaláveis.",
-    est: "EST. 2026 // FLORIANÓPOLIS, SC",
+    title: "LEO FLEITH // SOFTWARE ENGINEER",
+    subtitle: "Engenheiro de Software focado em sistemas back-end robustos, APIs escaláveis e infraestrutura. Construindo soluções em produção com TypeScript, NestJS, PostgreSQL, Docker e React — evoluindo para Go (Golang) e Cloud (AWS).",
+    est: "2027 EDITION // FLORIANÓPOLIS, SC",
     availability: "Disponibilidade",
-    openToWork: "TRABALHANDO ATUALMENTE",
+    openToWork: "EM ATUAÇÃO // ABERTO A OPORTUNIDADES",
     locationLabel: "Localização",
     location: "Florianópolis, SC",
-    buildVersion: "BUILD VERSION 1.0.0",
-    gallerySubtitle: "GALERIA DE PROJETOS",
-    galleryTitle: "DESTACADOS",
-    galleryListing: "// LISTING TOP 3 SELECTED PRODUCTIONS",
-    viewAllProjects: "VER TODOS OS PROJETOS",
+    buildVersion: "BUILD v2.0 // 2027",
+    gallerySubtitle: "SISTEMAS EM PRODUÇÃO",
+    galleryTitle: "DESTAQUES",
+    galleryListing: "// PRINCIPAIS SISTEMAS DESENVOLVIDOS NA UNICESUSC",
+    viewAllProjects: "EXPLORAR TODOS OS SISTEMAS",
     stats: {
-      projects: "PROJETOS COMPLETOS",
+      projects: "SISTEMAS EM PRODUÇÃO",
       experience: "ANOS DE EXPERIÊNCIA",
-      codeLines: "LINHAS DE CÓDIGO"
+      codeLines: "FOCO PRINCIPAL"
     }
   },
   "en-US": {
-    title: "LEO FLEITH // FULLSTACK",
-    subtitle: "Developer focused on creating high-performance systems and industrial interfaces. Transforming complex concepts into solid and scalable digital infrastructures.",
-    est: "EST. 2026 // FLORIANÓPOLIS, SC",
+    title: "LEO FLEITH // SOFTWARE ENGINEER",
+    subtitle: "Software Engineer focused on robust back-end systems, scalable APIs, and infrastructure. Delivering production applications with TypeScript, NestJS, PostgreSQL, Docker, and React — expanding into Go (Golang) and Cloud (AWS).",
+    est: "2027 EDITION // FLORIANÓPOLIS, SC",
     availability: "Availability",
-    openToWork: "CURRENTLY WORKING",
+    openToWork: "CURRENTLY EMPLOYED // OPEN TO ROLES",
     locationLabel: "Location",
     location: "Florianópolis, SC",
-    buildVersion: "BUILD VERSION 1.0.0",
-    gallerySubtitle: "PROJECT GALLERY",
+    buildVersion: "BUILD v2.0 // 2027",
+    gallerySubtitle: "PRODUCTION SYSTEMS",
     galleryTitle: "HIGHLIGHTED",
-    galleryListing: "// LISTING TOP 3 SELECTED PRODUCTIONS",
-    viewAllProjects: "VIEW ALL PROJECTS",
+    galleryListing: "// CORE INSTITUTIONAL SYSTEMS BUILT AT UNICESUSC",
+    viewAllProjects: "EXPLORE ALL SYSTEMS",
     stats: {
-      projects: "COMPLETED PROJECTS",
+      projects: "PRODUCTION SYSTEMS",
       experience: "YEARS OF EXPERIENCE",
-      codeLines: "LINES OF CODE"
+      codeLines: "CORE FOCUS"
     }
   }
 };

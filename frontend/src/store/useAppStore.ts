@@ -1,3 +1,4 @@
+
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { Language } from '../types/portfolio';
@@ -16,8 +17,8 @@ export const useAppStore = create<AppState>()(
     (set) => ({
       language: 'pt-BR',
       setLanguage: (language) => set({ language }),
-      toggleLanguage: () => set((state) => ({ 
-        language: state.language === 'pt-BR' ? 'en-US' : 'pt-BR' 
+      toggleLanguage: () => set((state) => ({
+        language: state.language === 'pt-BR' ? 'en-US' : 'pt-BR'
       })),
       activeProjectModal: null,
       openProjectModal: (activeProjectModal) => set({ activeProjectModal }),

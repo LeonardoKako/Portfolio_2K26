@@ -1,175 +1,116 @@
 import { Project } from '../types/portfolio';
-import mediaryImg from '../assets/projects/mediary.png';
-import formsUnicesuscImg from '../assets/projects/forms-unicesusc.vercel.app_.png';
+import intranetImg from '../assets/projects/intranet-unicesusc.jpg';
+import authImg from '../assets/projects/auth-unicesusc.jpg';
+import proComunidadeImg from '../assets/projects/pro-comunidade.jpg';
 import scapAdminImg from '../assets/projects/scap-admin.png';
-import arteDigitalImg from '../assets/projects/arte-digital-floripa.vercel.app_.png';
-import nathyFormaturaImg from '../assets/projects/nathy-formatura.vercel.app_.png';
-import andreFormaturaImg from '../assets/projects/andre-bittencourt.vercel.app_.png';
-import chronosImg from '../assets/projects/chronos-leonardo.vercel.app_.png';
-import intranetImg from '../assets/projects/intranet.png';
-import theBlogImg from '../assets/projects/theblog.png';
+import mediaryImg from '../assets/projects/mediary.png';
 
 export const projects: Project[] = [
   {
-    id: 'mediary',
-    title: 'Mediary',
+    id: 'intranet-unicesusc',
+    title: 'Intranet Corporativa Unicesusc',
+    badge: {
+      'pt-BR': 'Sistema Interno // Produção',
+      'en-US': 'Internal System // Production'
+    },
     description: {
-      'pt-BR': 'Aplicativo de diário de saúde estruturado como calendário, permitindo ao usuário registrar sintomas diários para acompanhamento médico. Suporta criação e edição de perfil de saúde completo. Usuário teste: usuario@mediary.com / Senha: 123456.',
-      'en-US': 'Health diary app designed as a calendar, allowing users to track daily symptoms for medical monitoring. Supports full profile creation and editing. Test User: usuario@mediary.com / Password: 123456.'
+      'pt-BR': 'Plataforma interna unificada desenvolvida para o Centro Universitário Cesusc, integrando portal de notícias e comunicados, atalhos setoriais, chat interno em equipe, sistema de chamados de TI e fluxo de solicitação de eventos institucionais com confirmação e feedbacks automatizados por e-mail.',
+      'en-US': 'Unified internal platform built for Centro Universitário Cesusc, integrating institutional news and announcements, department resources, team chat, an IT service-desk ticketing system, and event request workflows with automated email confirmation and feedback loops.'
     },
     shortDescription: {
-      'pt-BR': 'Diário de saúde em formato de calendário para registro e acompanhamento de sintomas.',
-      'en-US': 'Calendar-based health diary to record and monitor daily symptoms.'
+      'pt-BR': 'Portal corporativo unificado com comunicados, chat interno, chamados de TI e solicitação de eventos.',
+      'en-US': 'Unified corporate portal with announcements, team chat, IT ticketing, and event requests.'
     },
-    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Python', 'Supabase', 'Docker', 'Railway'],
-    image: mediaryImg,
+    stack: ['NestJS', 'Node.js', 'TypeScript', 'PostgreSQL', 'Prisma', 'Supabase', 'Docker', 'React', 'Tailwind CSS'],
+    image: intranetImg,
     highlighted: true,
-    date: '02/2026',
-    githubUrl: 'https://github.com/LeonardoKako/Mediary',
-    deployUrl: 'https://mediary-henna.vercel.app'
+    date: '2026',
+    deployUrl: 'https://intranet.unicesusc.edu.br/',
   },
   {
-    id: 'formularios-unicesusc',
-    title: 'Formulários Unicesusc',
+    id: 'auth-unicesusc',
+    title: 'Auth Unicesusc',
+    badge: {
+      'pt-BR': 'Identidade & Acesso // Produção',
+      'en-US': 'Identity & Access // Production'
+    },
     description: {
-      'pt-BR': 'Desenvolvido para atender às necessidades organizacionais da instituição, permitindo que usuários enviem solicitações de eventos com confirmação e recebimento de feedbacks diretamente por e-mail.',
-      'en-US': 'Developed to meet the organizational needs of the university, allowing users to submit event requests with email confirmation and feedback.'
+      'pt-BR': 'Serviço centralizado de autenticação (SSO/OAuth Google) e controle de acesso para unificar login, tokens JWT, gestão de backends/callbacks e trilha completa de auditoria de eventos e administradores entre os sistemas internos da universidade.',
+      'en-US': 'Centralized authentication (Google SSO/OAuth) and access-control service managing unified login, JWT tokens, backend/callback registry, administrators, and full audit logging across internal university systems.'
     },
     shortDescription: {
-      'pt-BR': 'Sistema de solicitações de eventos acadêmicos e feedbacks automatizados por e-mail.',
-      'en-US': 'Academic event request system with automated email feedback.'
+      'pt-BR': 'Serviço centralizado de SSO/Auth, gestão de backends, tokens JWT e trilha de auditoria.',
+      'en-US': 'Centralized SSO/Auth service with backend management, JWT tokens, and audit logs.'
     },
-    stack: ['React', 'TypeScript', 'Tailwind CSS', 'NestJS', 'Prisma', 'PostgreSQL', 'Supabase', 'Docker'],
-    image: formsUnicesuscImg,
+    stack: ['NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'JWT', 'Docker'],
+    image: authImg,
     highlighted: true,
-    date: '07/2026',
-    githubUrl: 'https://github.com/LeonardoKako/Forms-Unicesusc',
-    deployUrl: 'https://formularioeventos.unicesusc.edu.br/'
+    date: '2026',
+    deployUrl: 'https://auth.unicesusc.edu.br/',
+  },
+  {
+    id: 'pro-comunidade',
+    title: 'Sistema Pró-Comunidade',
+    badge: {
+      'pt-BR': 'Gestão Institucional // Produção',
+      'en-US': 'Institutional Platform // Production'
+    },
+    description: {
+      'pt-BR': 'Plataforma web completa para gestão do programa Pró-Comunidade da Unicesusc, integrando calendário de agendamentos, fila de triagem, liberação de alunos em plantão, templates dinâmicos de documentos/PDF e operação dos núcleos ESAJ, CEPSI, CEJUSC e CEPROJUR.',
+      'en-US': 'Comprehensive web platform managing Unicesusc\'s Pró-Comunidade outreach program, featuring appointment scheduling, triage queues, student shift clearance, dynamic PDF document templates, and multi-unit operations (ESAJ, CEPSI, CEJUSC, CEPROJUR).'
+    },
+    shortDescription: {
+      'pt-BR': 'Gestão de agendamentos, fila de triagem, documentos PDF e núcleos do programa Pró-Comunidade.',
+      'en-US': 'Scheduling, triage queues, dynamic PDF documents, and multi-unit workflows for Pró-Comunidade.'
+    },
+    stack: ['NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'Docker', 'React', 'Tailwind CSS'],
+    image: proComunidadeImg,
+    highlighted: true,
+    date: '2026',
+    deployUrl: 'https://procomunidade.unicesusc.edu.br/',
   },
   {
     id: 'scap-admin',
     title: 'Scap Admin',
+    badge: {
+      'pt-BR': 'Controle de Acesso // Full-Stack',
+      'en-US': 'Access Control // Full-Stack'
+    },
     description: {
       'pt-BR': 'Sistema completo de controle de acesso empresarial para gerenciamento de usuários, setores e logs de entrada e saída. Inclui um simulador de acesso integrado para geração dinâmica de registros.',
       'en-US': 'Complete business access control system to manage users, departments, and entry/exit logs. Includes an integrated access simulator for dynamic log generation.'
     },
     shortDescription: {
-      'pt-BR': 'Gerenciamento de controle de acesso corporativo com simulador de logs.',
-      'en-US': 'Corporate access control management with log simulator.'
+      'pt-BR': 'Gerenciamento de controle de acesso corporativo com simulador dinâmico de logs.',
+      'en-US': 'Corporate access control management with dynamic log simulator.'
     },
-    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Prisma', 'PostgreSQL', 'Docker'],
+    stack: ['Node.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'Docker', 'React', 'Tailwind CSS'],
     image: scapAdminImg,
-    highlighted: true,
+    highlighted: false,
     date: '05/2026',
     videoUrl: 'https://youtu.be/Bt42eIvcru4',
     githubUrl: 'https://github.com/LeonardoKako/SCAP-Admin'
   },
   {
-    id: 'intranet-corporativa',
-    title: 'Intranet',
+    id: 'mediary',
+    title: 'Mediary',
+    badge: {
+      'pt-BR': 'Aplicação Web // Python & React',
+      'en-US': 'Web Application // Python & React'
+    },
     description: {
-      'pt-BR': 'Projeto inicial de um portal de intranet corporativa para centralização de tarefas, documentos e atividades internas do setor da empresa. Projeto atualmente pausado.',
-      'en-US': 'Initial stage of a corporate intranet portal for centralizing tasks, documents, and internal department activities. Project currently on hold.'
+      'pt-BR': 'Aplicativo de diário de saúde estruturado como calendário, permitindo registrar sintomas diários para acompanhamento médico com criação e edição de perfil completo e deploy containerizado.',
+      'en-US': 'Calendar-based health diary application allowing users to track daily symptoms for medical monitoring, featuring full profile management and containerized deployment.'
     },
     shortDescription: {
-      'pt-BR': 'Portal de intranet inicial para centralização de documentos e atividades.',
-      'en-US': 'Initial intranet portal for centralizing documents and activities.'
+      'pt-BR': 'Diário de saúde em formato de calendário com back-end em Python e deploy em Docker/Railway.',
+      'en-US': 'Calendar-based health diary with Python back-end and Docker/Railway deployment.'
     },
-    stack: ['React', 'TypeScript', 'Tailwind CSS', 'NestJS', 'TypeORM', 'PostgreSQL'],
-    image: intranetImg,
+    stack: ['Python', 'Supabase', 'Docker', 'Railway', 'React', 'TypeScript', 'Tailwind CSS'],
+    image: mediaryImg,
     highlighted: false,
-    date: '12/2025',
-    videoUrl: 'https://youtu.be/vYatGFRGcZI',
-    githubUrl: 'https://github.com/LeonardoKako/Intranet'
+    date: '04/2026',
+    githubUrl: 'https://github.com/LeonardoKako/Mediary',
+    deployUrl: 'https://mediary-henna.vercel.app'
   },
-  {
-    id: 'chronos-pomodoro',
-    title: 'Chronos Pomodoro',
-    description: {
-      'pt-BR': 'Gerenciador de tarefas e foco utilizando a técnica Pomodoro. Oferece controle de configurações de tempos e cores, salvando todos os dados localmente no navegador.',
-      'en-US': 'Task and focus manager using the Pomodoro technique. Offers configurations for timers and theme colors, saving all data locally in the browser.'
-    },
-    shortDescription: {
-      'pt-BR': 'Timer de foco baseado na técnica Pomodoro com armazenamento local.',
-      'en-US': 'Focus timer based on the Pomodoro technique with local storage.'
-    },
-    stack: ['React', 'TypeScript', 'CSS'],
-    image: chronosImg,
-    highlighted: false,
-    date: '06/2025',
-    githubUrl: 'https://github.com/LeonardoKako/chronos-pomodoro',
-    deployUrl: 'https://andre-bittencourt.vercel.app/'
-  },
-  {
-    id: 'arte-digital-floripa',
-    title: 'Arte Digital Floripa',
-    description: {
-      'pt-BR': 'Landing-page interativa criada para digitalizar e expor obras de arte físicas, contando com um painel de administração específico para a adição e edição do acervo artístico. O projeto segue em desenvolvimento.',
-      'en-US': 'Interactive landing page designed to digitalize and showcase physical artworks, featuring a specific admin panel for collection additions and edits. Project remains in development.'
-    },
-    shortDescription: {
-      'pt-BR': 'Landing-page de exposição e gerenciamento de acervo de arte digital.',
-      'en-US': 'Landing page to showcase and manage digital art collections.'
-    },
-    stack: ['React', 'JavaScript', 'CSS', 'Node.js', 'Supabase'],
-    image: arteDigitalImg,
-    highlighted: false,
-    date: '07/2026',
-    githubUrl: 'https://github.com/LeonardoKako/Arte_Digital_Floripa',
-    deployUrl: 'https://arte-digital-floripa.vercel.app/'
-  },
-  {
-    id: 'formatura-nathalia',
-    title: 'Formatura Nathalia',
-    description: {
-      'pt-BR': 'Landing-page personalizada desenvolvida com foco em performance e design responsivo para divulgar a formatura de medicina da Dra. Nathalia Fleith.',
-      'en-US': 'Custom landing page built with a focus on performance and responsive design to advertise Dr. Nathalia Fleith\'s medical graduation.'
-    },
-    shortDescription: {
-      'pt-BR': 'Landing-page comemorativa da formatura de medicina da Dra. Nathalia Fleith.',
-      'en-US': 'Celebratory landing page for Dr. Nathalia Fleith\'s medical graduation.'
-    },
-    stack: ['React', 'TypeScript', 'Tailwind CSS'],
-    image: nathyFormaturaImg,
-    highlighted: false,
-    date: '02/2026',
-    githubUrl: 'https://github.com/LeonardoKako/nathy-formatura',
-    deployUrl: 'https://nathy-formatura.vercel.app/'
-  },
-  {
-    id: 'formatura-andre',
-    title: 'André Formatura',
-    description: {
-      'pt-BR': 'Landing-page elegante e responsiva desenvolvida para a divulgação e comemoração da formatura de medicina do Dr. André Bittencourt.',
-      'en-US': 'Elegant and responsive landing page built for advertising and celebrating Dr. André Bittencourt\'s medical graduation.'
-    },
-    shortDescription: {
-      'pt-BR': 'Landing-page comemorativa da formatura de medicina do Dr. André Bittencourt.',
-      'en-US': 'Celebratory landing page for Dr. André Bittencourt\'s medical graduation.'
-    },
-    stack: ['React', 'TypeScript', 'Tailwind CSS'],
-    image: andreFormaturaImg,
-    highlighted: false,
-    date: '11/2025',
-    githubUrl: 'https://github.com/LeonardoKako/formatura-andre',
-    deployUrl: 'https://andre-bittencourt.vercel.app/'
-  },
-  {
-    id: 'the-blog-fullstack',
-    title: 'The Blog',
-    description: {
-      'pt-BR': 'Blog fullstack interativo com rotas protegidas que permite aos usuários cadastrados gerenciar publicações pessoais e comentar em postagens existentes.',
-      'en-US': 'Fullstack interactive blog with protected routes allowing registered users to manage personal publications and comment on existing posts.'
-    },
-    shortDescription: {
-      'pt-BR': 'Plataforma de blog fullstack interativa com autenticação e banco de dados.',
-      'en-US': 'Fullstack interactive blog platform with authentication and database.'
-    },
-    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'TypeORM', 'SQLite'],
-    image: theBlogImg,
-    highlighted: false,
-    date: '05/2025',
-    githubUrl: 'https://github.com/LeonardoKako/the-blog-nextjs',
-    videoUrl: 'https://www.loom.com/share/71950973e3c34a519156d6bdf3e5612a?sid=98cbbd7a-8623-4d8e-a835-5ef32a864d6e'
-  }
 ];

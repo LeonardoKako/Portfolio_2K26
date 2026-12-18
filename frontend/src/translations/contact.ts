@@ -1,7 +1,7 @@
 export const contact = {
   "pt-BR": {
     title: "INICIAR CONTATO",
-    subtitle: "Disponível para funções de engenharia desafiadoras e projetos freelance. Entre em contato via e-mail ou conecte-se nas redes sociais.",
+    subtitle: "Aberto a oportunidades de engenharia de software (Back-End / Full-Stack), projetos desafiadores e troca de ideias sobre arquitetura, Go e Cloud.",
     directTransmission: "Transmissão Direta",
     copyEmail: "COPIAR E-MAIL",
     copied: "E-mail copiado!",
@@ -10,7 +10,7 @@ export const contact = {
     connection: "segura",
     instagram: "SOCIAL NETWORK",
     whatsapp: "DIRECT MESSAGE",
-    contactModule: "MÓDULO DE CONTATO // EST. 2026 // CONECTANDO NÓS",
+    contactModule: "MÓDULO DE CONTATO // 2027 // CONECTANDO NÓS",
     ctaTitle1: "VAMOS ",
     ctaTitle2: "CONSTRUIR",
     ctaTitle3: "ALGO ",
@@ -25,7 +25,7 @@ export const contact = {
   },
   "en-US": {
     title: "INITIATE CONTACT",
-    subtitle: "Available for challenging engineering roles and freelance projects. Reach out via email or connect on social networks.",
+    subtitle: "Open to challenging Software Engineering roles (Back-End / Full-Stack), architectural discussions, and impactful projects involving Go, TypeScript, and Cloud.",
     directTransmission: "Direct Transmission",
     copyEmail: "COPY EMAIL",
     copied: "Email copied!",
@@ -34,7 +34,7 @@ export const contact = {
     connection: "secure",
     instagram: "SOCIAL NETWORK",
     whatsapp: "DIRECT MESSAGE",
-    contactModule: "CONTACT_MODULE // EST. 2026 // CONNECTING_NODES",
+    contactModule: "CONTACT_MODULE // 2027 // CONNECTING_NODES",
     ctaTitle1: "LET'S ",
     ctaTitle2: "BUILD",
     ctaTitle3: "SOMETHING ",

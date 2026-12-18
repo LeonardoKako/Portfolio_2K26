@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leonardo Fleith — Engenheiro de Software (2027)</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 12mm 14mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 9.4pt;
+      line-height: 1.38;
+      color: #111827;
+      background: #e5e7eb;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 16px auto;
+      padding: 12mm 14mm;
+      background: #ffffff;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid #111827;
+    }
+
+    header h1 {
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #0f172a;
+      line-height: 1.15;
+    }
+
+    .role-subtitle {
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: #374151;
+      margin-top: 2px;
+      margin-bottom: 5px;
+    }
+
+    .contact-line {
+      font-size: 8.8pt;
+      color: #374151;
+    }
+
+    .contact-line a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    .contact-line a:hover {
+      text-decoration: underline;
+    }
+
+    .sep {
+      margin: 0 5px;
+      color: #9ca3af;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 9.5px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 9.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #0f172a;
+      border-bottom: 1px solid #d1d5db;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+
+    /* Summary */
+    .summary p {
+      text-align: left;
+      color: #1f2937;
+    }
+
+    /* Entries */
+    .entry {
+      margin-bottom: 7px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 9.6pt;
+      color: #0f172a;
+    }
+
+    .entry-meta {
+      font-size: 8.8pt;
+      color: #4b5563;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    .entry-sub {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 9pt;
+      color: #374151;
+      font-style: italic;
+      margin-bottom: 3px;
+    }
+
+    .tech-stack {
+      font-style: normal;
+      font-size: 8.5pt;
+      color: #4b5563;
+      margin-top: 1px;
+      margin-bottom: 3px;
+    }
+
+    .tech-stack strong {
+      color: #1f2937;
+      font-weight: 600;
+    }
+
+    ul {
+      padding-left: 16px;
+      margin-top: 2px;
+    }
+
+    li {
+      margin-bottom: 2.5px;
+      color: #1f2937;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Skills */
+    .skills-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .skills-list li {
+      margin-bottom: 3px;
+    }
+
+    .skills-list strong {
+      color: #0f172a;
+      font-weight: 600;
+    }
+
+    /* Compact inline row for Languages */
+    .inline-meta {
+      color: #1f2937;
+    }
+
+    .inline-meta strong {
+      color: #0f172a;
+    }
+
+    /* Print button (hidden on print) */
+    .print-bar {
+      width: 210mm;
+      margin: 12px auto 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 9pt;
+      color: #374151;
+    }
+
+    .print-btn {
+      background: #111827;
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-size: 9pt;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .print-btn:hover {
+      background: #1f2937;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .print-bar {
+        display: none;
+      }
+
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      a {
+        color: #111827 !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="print-bar">
+    <span>Dica: Pressione <strong>Ctrl + P</strong> → Salvar como PDF (Margens: Padrão/Nenhuma, Escala: 100%, 1 página
+      A4).</span>
+    <button class="print-btn" onclick="window.print()">Exportar PDF</button>
+  </div>
+
+  <main class="page">
+    <!-- ==================== CABEÇALHO ==================== -->
+    <!-- TODO: Substitua os links href abaixo pelas suas URLs reais de LinkedIn, GitHub e Portfólio -->
+    <header>
+      <h1>Leonardo Fleith</h1>
+      <div class="role-subtitle">Engenheiro de Software | Back-End &amp; Full-Stack</div>
+      <div class="contact-line">
+        Florianópolis, SC
+        <span class="sep">|</span>
+        (48) 98835-2502
+        <span class="sep">|</span>
+        <a href="mailto:fleithkako@gmail.com">fleithkako@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/leonardo-jo%C3%A3o-fleith/" target="_blank">LinkedIn</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/LeonardoKako" target="_blank">GitHub</a>
+        <span class="sep">|</span>
+        <a href="https://leonardo-fleith.vercel.app/" target="_blank">Portfólio</a>
+      </div>
+    </header>
+
+    <!-- ==================== RESUMO ==================== -->
+    <section class="summary">
+      <h2>Resumo Profissional</h2>
+      <p>
+        Engenheiro de Software graduado em Análise e Desenvolvimento de Sistemas, focado no projeto e desenvolvimento de
+        sistemas web em produção e serviços back-end. Experiência na entrega ponta a ponta de aplicações institucionais
+        com TypeScript, Node.js, NestJS, PostgreSQL, Prisma, Docker e React, aliada à vivência prática em infraestrutura
+        corporativa de TI. Em aprofundamento contínuo em Go (Golang) como stack principal de back-end e arquitetura
+        Cloud (AWS).
+      </p>
+    </section>
+
+    <!-- ==================== EXPERIÊNCIA ==================== -->
+    <section>
+      <h2>Experiência Profissional</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Centro Universitário Cesusc (Unicesusc)</span>
+          <span class="entry-meta">Jul 2025 – Atual</span>
+        </div>
+        <div class="entry-sub">
+          <span>Engenheiro de Software</span>
+          <span>Florianópolis, SC</span>
+        </div>
+        <ul>
+          <li>Projeto, desenvolvimento e manutenção de sistemas web internos críticos utilizados por setores acadêmicos
+            e administrativos, atuando em APIs back-end, modelagem de dados relacional, containerização e interfaces
+            front-end.</li>
+          <li>Desenvolvimento de serviços REST e bancos de dados com NestJS, Node.js, TypeScript, Prisma ORM e
+            PostgreSQL, utilizando Docker para padronização de ambientes e agilidade na entrega de soluções internas.
+          </li>
+          <li>Atuação em infraestrutura corporativa de TI, incluindo servidores, redes, manutenção de hardware e
+            diagnóstico de ambientes, conectando engenharia de software à confiabilidade operacional do dia a dia.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== PRINCIPAIS SISTEMAS ==================== -->
+    <section>
+      <h2>Principais Sistemas Desenvolvidos (Unicesusc)</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Intranet Corporativa — Chat, Chamados &amp; Solicitação de Eventos</span>
+          <span class="entry-meta">Unicesusc</span>
+        </div>
+        <div class="tech-stack"><strong>Stack:</strong> NestJS, Node.js, TypeScript, PostgreSQL, Prisma, Supabase,
+          Docker, React, Tailwind CSS</div>
+        <ul>
+          <li>Desenvolvimento de plataforma interna unificada integrando comunicação por chat, gestão de chamados de TI
+            e formulários de solicitação de eventos institucionais com confirmação e feedbacks automatizados por e-mail.
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Sistema de Autenticação Centralizada (Auth Unicesusc)</span>
+          <span class="entry-meta">Unicesusc</span>
+        </div>
+        <div class="tech-stack"><strong>Stack:</strong> NestJS, TypeScript, PostgreSQL, Prisma, JWT, Docker</div>
+        <ul>
+          <li>Criação de serviço centralizado de autenticação e controle de acesso para padronizar login, sessões via
+            tokens e permissões de usuários entre múltiplos sistemas internos da universidade.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Sistema de Gestão Pró-Comunidade</span>
+          <span class="entry-meta">Unicesusc</span>
+        </div>
+        <div class="tech-stack"><strong>Stack:</strong> NestJS, TypeScript, PostgreSQL, Prisma, Docker, React, Tailwind
+          CSS</div>
+        <ul>
+          <li>Engenharia de aplicação web voltada à digitalização e gestão de cadastros, regras operacionais e
+            atendimentos do programa institucional Pró-Comunidade.</li>
+        </ul>
+      </div>
+
+      <!--
+      ==================== ESPAÇO PARA FUTURO PROJETO EM GO ====================
+      Descomente quando publicar seu primeiro projeto em Go no GitHub:
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Nome do Projeto (Go) — <a href="https://github.com/SEU-GITHUB/REPO">GitHub</a></span>
+          <span class="entry-meta">2027</span>
+        </div>
+        <div class="tech-stack"><strong>Stack:</strong> Go (Golang), PostgreSQL, Docker, AWS</div>
+        <ul>
+          <li>Descreva o problema resolvido, arquitetura de API/concorrência e resultado obtido.</li>
+        </ul>
+      </div>
+      -->
+    </section>
+
+    <!-- ==================== COMPETÊNCIAS TÉCNICAS ==================== -->
+    <section>
+      <h2>Competências Técnicas</h2>
+      <ul class="skills-list">
+        <li><strong>Back-End &amp; Linguagens:</strong> TypeScript, Node.js, NestJS, Go (Golang), Express, APIs REST,
+          JWT, Prisma ORM, Python</li>
+        <li><strong>Bancos de Dados:</strong> PostgreSQL, SQL Server, MongoDB, Supabase, Firebase</li>
+        <li><strong>Cloud, DevOps &amp; Infraestrutura:</strong> Docker, Git, GitHub, CI/CD, AWS, Servidores
+          Corporativos, Redes e Infraestrutura de TI</li>
+        <li><strong>Front-End:</strong> React, JavaScript, Tailwind CSS, Zustand, React Hook Form, Zod, Axios, Vite</li>
+        <li><strong>Boas Práticas:</strong> Clean Code, Arquitetura de Software, Testes Automatizados (Jest),
+          Metodologias Ágeis (Scrum, Kanban)</li>
+      </ul>
+    </section>
+
+    <!-- ==================== FORMAÇÃO ==================== -->
+    <section>
+      <h2>Formação Acadêmica</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)</span>
+          <span class="entry-meta">Ago 2024 – Ago 2026</span>
+        </div>
+        <div class="entry-sub">
+          <span>Centro Universitário Cesusc — Concluído</span>
+          <span>Florianópolis, SC</span>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Engenheiro Front-End (Formação Profissionalizante)</span>
+          <span class="entry-meta">Ago 2024 – Fev 2025</span>
+        </div>
+        <div class="entry-sub">
+          <span>EBAC — Escola Britânica de Artes Criativas e Tecnologia</span>
+          <span>Online</span>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas</span>
+          <span class="entry-meta">Jan 2021 – Jan 2024</span>
+        </div>
+        <div class="entry-sub">
+          <span>SESI SENAI</span>
+          <span>Florianópolis, SC</span>
+        </div>
+      </div>
+    </section>
+
+    <!--
+    ==================== ESPAÇO PARA CERTIFICAÇÕES ====================
+    Descomente quando concluir sua certificação AWS:
+
+    <section>
+      <h2>Certificações</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">AWS Certified Cloud Practitioner (ou Solutions Architect – Associate)</span>
+          <span class="entry-meta">2027</span>
+        </div>
+      </div>
+    </section>
+    -->
+
+    <!-- ==================== IDIOMAS ==================== -->
+    <section>
+      <h2>Idiomas</h2>
+      <p class="inline-meta">
+        <strong>Português:</strong> Nativo
+        <span class="sep">|</span>
+        <strong>Inglês:</strong> Avançado (Técnico e Profissional)
+        <span class="sep">|</span>
+        <strong>Espanhol:</strong> Básico
+      </p>
+    </section>
+  </main>
+</body>
+
+</html>

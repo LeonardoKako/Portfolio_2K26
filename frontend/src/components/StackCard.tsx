@@ -14,7 +14,7 @@ const StackCard: React.FC<Props> = ({ skill, index }) => {
   const serial = `MOD-${String(index + 1).padStart(2, "0")}`;
 
   return (
-    <div className='bg-surface-container-high border border-outline/10 p-lg group hover:border-primary/40 transition-all duration-500 relative overflow-hidden flex flex-col gap-md'>
+    <div className='bg-surface-container border border-outline/20 rounded-xl p-lg group hover:border-primary/45 transition-all duration-500 relative overflow-hidden flex flex-col gap-md'>
       {/* Grid Pattern Background */}
       <div
         className='absolute inset-0 opacity-[0.03] group-hover:opacity-[0.07] transition-opacity pointer-events-none'
@@ -30,11 +30,11 @@ const StackCard: React.FC<Props> = ({ skill, index }) => {
           <span className='font-mono text-[10px] text-primary tracking-[0.3em] mb-1 opacity-70'>
             {serial}
           </span>
-          <h3 className='font-display-lg text-[1.8rem] md:text-[2.2rem] text-on-surface leading-[0.8] uppercase tracking-tighter group-hover:text-primary transition-colors'>
+          <h3 className='font-display-lg font-bold text-[1.6rem] md:text-[1.9rem] text-on-surface leading-tight uppercase tracking-tight group-hover:text-primary transition-colors'>
             {skill.name}
           </h3>
         </div>
-        <div className='w-12 h-12 bg-background border border-outline/20 flex items-center justify-center text-on-surface-variant group-hover:text-primary group-hover:border-primary/40 transition-all shadow-[4px_4px_0px_rgba(129,216,172,0.1)] group-hover:shadow-[4px_4px_0px_rgba(129,216,172,0.2)]'>
+        <div className='w-12 h-12 rounded-lg bg-background border border-outline/25 flex items-center justify-center text-on-surface-variant group-hover:text-primary group-hover:border-primary/45 transition-all shadow-[4px_4px_0px_rgba(56,189,248,0.1)] group-hover:shadow-[4px_4px_0px_rgba(56,189,248,0.25)]'>
           <Icon className='w-6 h-6' />
         </div>
       </div>
